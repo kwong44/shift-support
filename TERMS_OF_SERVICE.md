@@ -1,7 +1,6 @@
 # Terms of Service
 
-**Effective Date:** [INSERT DATE]
-
+**Effective Date:** August 20, 2025
 ## 1. Acceptance of Terms
 
 By downloading, installing, accessing, or using the Shift mobile application ("App"), you agree to be bound by these Terms of Service ("Terms"). If you do not agree to these Terms, do not use the App.
@@ -146,9 +145,8 @@ TO THE MAXIMUM EXTENT PERMITTED BY LAW:
 ## 13. Contact Information
 
 If you have questions about these Terms, please contact us at:
-- Email: [YOUR EMAIL]
-- Website: [YOUR WEBSITE]
-- Address: [YOUR ADDRESS]
+- Email: kywong.design@gmail.com
+- Website: Coming Soon
 
 ## 14. Governing Law
 
@@ -160,4 +158,4 @@ If any provision of these Terms is found to be unenforceable, the remaining prov
 
 ---
 
-**Last Updated:** [INSERT DATE]
+**Last Updated:** August 20, 2025
